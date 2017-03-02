@@ -1,5 +1,5 @@
 # Project description
-The Open Transport Data project is an innovation project for the public sector partially funded by the Research Council of Norway. The project runs from april 2016 to april 2019.
+The Open Transport Data Project ([https://opentransportdata.wordpress.com/](https://opentransportdata.wordpress.com/)) is an innovation project for the public sector partially funded by the Research Council of Norway. The project runs from april 2016 to april 2019.
 
 The project aims to establish knowledge, tools, services and methods to help transport authorities in publishing open data accommodating user needs and facilitating utilization. 
 One of the expected results from the project is a federated catalogue system for discovery of open data and data characteristics (security issues, quality, type of data, etc.) across different data sources and providers. 
