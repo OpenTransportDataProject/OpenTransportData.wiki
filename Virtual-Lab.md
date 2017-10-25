@@ -2,7 +2,7 @@ This virtual lab gives you quick access to information and tools for publishing 
 
 # Use open data
 * [Search for open transport data](http://78.91.98.234:3000/)
-* Browse catalog
+* [Browse catalog](http://78.91.98.234:5000/dataset)
 * Present data
 * Connect data
 * Experiment
