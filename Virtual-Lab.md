@@ -1,0 +1,16 @@
+This virtual lab gives you quick access to information and tools for publishing and using open transport data.
+
+# Use open data
+* Search for open transport data
+* Browse catalog
+* Present data
+* Connect data
+* Experiment
+
+# Publish data
+* Select data set to open
+* Prepare data for publication
+* Describe data
+* Host data
+* Present data
+* Collect feedback
