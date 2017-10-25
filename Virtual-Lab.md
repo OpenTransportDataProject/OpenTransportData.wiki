@@ -7,7 +7,7 @@ This virtual lab gives you quick access to information and tools for publishing 
 * Connect data
 * Experiment
 
-# Publish data
+# Publish open data
 * Select data set to open
 * Prepare data for publication
 * Describe data
